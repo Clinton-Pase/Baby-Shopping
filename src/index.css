@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+
+* {
+    margin: 0;
+    font-family: Inconsolata;
+
+}
+
+.site-container{
+    margin: 0 ;
+    padding:0;
+}
+
+
+.navBar {
+    display: flex;
+    align-items: center;
+    padding: 1.25rem;
+    margin: 0 auto;
+    border-bottom: 1px solid #f2f2f2;
+
+}
+
+.navBar img {
+    margin-left: 3.75em;
+}
+
+.navBar .links {
+    margin-left: auto;
+    padding: 0.9em;
+}
+
+
+
+.home h2 {
+    text-align: center;
+    font-size: 3.8rem;
+    margin-top: 5.7rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    font-weight: 500;
+
+
+
+}
+
+.home p {
+    margin-top: 80px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.home button {
+    padding: 1rem 1.6rem;
+    margin-left: 1rem;
+    margin-top: 30px;
+    background-color: rgb(0, 76, 255);
+    border: none;
+    border-radius: 5px;
+    color: #f2f2f2;
+    font-size: 19px;
+}
+
+.home button:hover {
+    color: #fff;
+    background: #000;
+}
+
+.arrive {
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+
+.arrive h2 {
+    margin-left: 5rem;
+    font-size: 2.5rem;
+    margin-top: 3rem;
+
+}
+
+.arrive p {
+    margin-left: 75px;
+    font-size: 20px;
+    margin-top: 15px;
+    font-weight: 400;
+}
+
+.dropdown {
+    position: absolute;
+    top: 127.5%;
+    left: 180px;
+}
+
+select {
+    padding: 7px 8px;
+}
+
+option {
+    padding: 20px 20px;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 90px;
+}
+
+.flex-item {
+    width: 18%;
+    cursor: pointer;
+    margin-bottom: 65px;
+    margin-left: 40px;
+    border-radius: 20px;
+    height: 380px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.5);
+    border: 1px solid #958e8e;
+
+}
+
+
+.flex-item img {
+    width: 42%;
+    height: 12.5rem;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.flex-item p {
+    font-size: 14px;
+    /* Default paragraph size */
+    line-height: 1.4;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+
+.inline-paragraph {
+    display: inline-block;
+}
+
+.flex-item button {
+    padding: 0.7rem 4.2rem;
+    margin-top: 1.25rem;
+    margin-left: 1rem;
+    color: #ffffff;
+    background-color: rgb(0, 76, 255);
+    border: none;
+    border-radius: 4px;
+}
+
+.flex-item button:hover {
+    color: #ffffff;
+    background: #000;
+}
+
+.flex-item h4 {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+#cancel {
+    text-decoration: line-through;
+    color: rgb(141, 142, 143);
+}
+
+.numeric {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 55rem;
+}
+
+.numeric img {
+    margin-top: 5px;
+    cursor: pointer;
+    background: #c8b9d1;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.numeric img:hover {
+
+    background: #efefef;
+}
+
+.forward {
+    margin-left: 5px;
+}
+
+.numeric p {
+    margin: 20px;
+    cursor: pointer;
+    background: #464646;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 7px;
+}
+
+.numeric p:hover {
+    color: #f2f2f2;
+    background: #0953de;
+}
+
+footer {
+
+    height: 50vh;
+    background: #efefef;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 3rem 1.5rem;
+}
+
+.about {
+    margin-left: -40px;
+}
+
+.about p {
+    font-size: 3vw;
+}
+
+.footer .about p {
+    font-size: 15px;
+    margin-left: -30px;
+}
+
+.app img {
+    height: 100px;
+}
+
+.app h3 {
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+.news p {
+    font-size: 15px;
+    margin-left: 4.5rem;
+    margin-top: 0.7rem;
+}
+
+.news h3 {
+    margin-left: 70px;
+}
+
+.news input {
+    margin-left: 70px;
+    margin-top: 15px;
+    padding: 5px;
+    width: 200px;
+    height: 19px;
+    border-radius: 4px;
+    text-align: center;
+    outline: none;
+    border: none;
+}
+
+.news button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background: #0953de;
+    border: none;
+    margin-left: 20px;
+    color: #ffffff;
+    border-radius: 3px;
+
+}
+
+.news button:hover {
+    color: #ffffff;
+    background: #000;
+
+}
+
+.soc {
+    display: flex;
+    align-items: center;
+    margin-top: 13px;
+    justify-content: space-evenly;
+    margin-left: -90px;
+}
+
+@media only screen and (max-width:42rem) {
+    .navBar img {
+        margin-left: 1rem;
+        max-width: 42%
+    }
+
+
+    .navBar .links img {
+        display: none;
+    }
+
+    .home h2 {
+        font-size: clamp(1rem, 12.8vw, 3.21rem);
+        margin-top: 4.5rem;
+        padding: 1rem;
+    }
+
+    .home p {
+        font-size: clamp(1rem, 6.8vw, 3.21rem);
+        padding: 0.6rem;
+        margin-top: -1rem;
+    }
+
+    .home button {
+        margin-left: -8%;
+        padding: 0.7rem;
+    }
+
+    .flex-item {
+        flex: 0 1rem calc(50% - 8px);
+        /* 2 items per row */
+        width: 39%;
+        /* Enforce maximum width */
+        height: 250px;
+        margin-left: 0.5rem;
+
+    }
+
+    .flex-item p {
+        font-size: 3.5vw !important;
+        margin-left: 15px !important;
+        font-weight: 500;
+    }
+
+    .flex-item img {
+        width: 87%;
+        height: 40%;
+    }
+
+    .flex-item button {
+        padding: 0.3rem 1.2rem;
+        margin-top: 0.5rem !important;
+        margin-left: 1.1rem;
+        color: #ffffff;
+        background-color: rgb(0, 76, 255);
+        border: none;
+        border-radius: 2px;
+    }
+
+    .inline-paragraph {
+        font-size: 3vw !important;
+    }
+
+    .arrive h2 {
+        text-align: center;
+        font-size: clamp(1rem, 9.8vw, 3.21rem);
+        margin-left: -0.8rem
+    }
+
+    .arrive p {
+        font-size: clamp(1rem, 6.8vw, 3.21rem);
+        margin-left: 3.5rem;
+        margin-top: 1rem;
+    }
+
+    .dropdown {
+
+        margin-left: 11rem;
+        margin-top: -36px !important;
+        position: static;
+        width: 35%;
+    }
+
+    .numeric {
+        margin-top: 92rem;
+    }
+
+
+    footer {
+
+        height: 115vh;
+        background: #efefef;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .about h3 {
+        text-align: center;
+        font-size: 5vw;
+        margin-left: 2rem;
+    }
+
+    .soc {
+        margin-left: 2rem;
+
+    }
+
+    .about p {
+        text-align: center;
+        padding-left: 4rem;
+        font-size: 6vw;
+    }
+
+    .app h3 {
+        text-align: center;
+        font-size: 5vw;
+    }
+
+    .news {
+        margin-left: -2.5rem;
+
+    }
+
+    .news h3 {
+        text-align: left;
+        font-size: 5vw;
+    }
+
+    .news p {
+        font-size: 3.5vw;
+        text-align: left;
+    }
+
+    .news input {
+        width: 40%;
+    }
+
+}
