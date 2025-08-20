@@ -1,4 +1,5 @@
 import bgImage from "../assets/bgImage.png";
+
 console.log(bgImage);
 // The image is imported and stored in the bgImage variable.
 
